@@ -7,6 +7,7 @@ import WhyMe from "@/components/WhyMe";
 import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import BookingForm from "@/components/BookingForm";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
       <Faq />
       <Contact />
       <Footer />
+      <BookingForm />
     </main>
   );
 }

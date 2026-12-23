@@ -43,18 +43,20 @@ export const siteConfig = {
     heroImage: "/hero.jpg",
     heroImageAlt: "Model with long silky straight shiny hair after keratin treatment",
     stats: [
-      { value: "500+", label: "Happy clients" },
+      { value: "50+", label: "Happy clients" },
       { value: "4-6 mo", label: "Lasting smoothness" },
       { value: "100%", label: "Premium formulas" },
     ],
   },
 
   // Navigation links (anchor ids must match section ids)
+  // Navigation links (anchor ids must match section ids)
   navLinks: [
     { label: "Services", href: "#services" },
     { label: "Results", href: "#results" },
     { label: "Why Me", href: "#why-me" },
     { label: "FAQ", href: "#faq" },
+    { label: "Book", href: "#booking" },
     { label: "Contact", href: "#contact" },
   ],
 
@@ -64,18 +66,18 @@ export const siteConfig = {
       title: "Keratin Straightening",
       description:
         "Classic smoothing for frizzy, wavy hair. Seals the cuticle for mirror shine.",
-      price: "from $80",
+      price: "from $150",
       duration: "2-3 hours",
     },
     {
       title: "Hair Botox",
       description:
         "Deep nourishment and softness. Ideal for thin, tired or bleached hair.",
-      price: "from $70",
+      price: "from $130",
       duration: "1.5-2 hours",
     },
     {
-      title: "Nanoplasty",
+      title: "Scalp Peeling",
       description:
         "Next-generation straightening with a natural look. Great for thick, curly hair.",
       price: "from $90",
@@ -85,23 +87,16 @@ export const siteConfig = {
       title: "Bio-Straightening",
       description:
         "Gentle amino-acid smoothing with no harsh fumes. For sensitive scalps.",
-      price: "from $85",
+      price: "from $250",
       duration: "2-3 hours",
     },
     {
       title: "Hair Reconstruction",
       description:
         "Intensive repair for damaged, brittle ends. Restores shine step by step.",
-      price: "from $60",
+      price: "from $100",
       duration: "1-2 hours",
-    },
-    {
-      title: "Custom Work",
-      description:
-        "Complex cases and corrections after other salons. Personal formula.",
-      price: "from $XX",
-      duration: "By consultation",
-    },
+    },  
   ] as Service[],
 
   // Results gallery — drop files into /public/gallery and update src paths here.
@@ -165,14 +160,14 @@ export const siteConfig = {
 
   // Contact and socials — replace with real links
   socials: {
-    telegram: "https://t.me/your_username",
-    whatsapp: "https://wa.me/10000000000",
-    tiktok: "https://tiktok.com/@your_username",
-    instagram: "https://instagram.com/your_username",
+    telegram: "https://t.me/gazabii",
+    whatsapp: "https://wa.me/12673671117",
+    tiktok: "https://www.tiktok.com/@nigagzbv?_r=1&_t=ZS-9CSqoRN6Dxs",
+    instagram: "https://www.instagram.com/hairmaker.tj?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==",
   },
 
   contact: {
-    address: "123 Beauty Street, Your City",
+    address: "501Bells ct Bensalem Pa, Philadelphia",
     workingHours: "Mon-Sat, 10:00-19:00, by appointment",
     phoneNote: "Fastest reply on Telegram and WhatsApp",
   },
